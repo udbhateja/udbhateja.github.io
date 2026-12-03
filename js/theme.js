@@ -1,20 +1,11 @@
-/* Light / dark toggle. The first theme is set by a small script in <head>
-   (saved choice, else the system setting); this file wires up the button. */
+/* Light / dark toggle. Light is the default; a small script in <head>
+   switches to dark before paint only if the visitor picked dark before.
+   This file wires up the button and saves the choice. */
 (function () {
   "use strict";
 
   var root = document.documentElement;
   var button = document.getElementById("theme-toggle");
-  var system = window.matchMedia("(prefers-color-scheme: dark)");
-
-  function saved() {
-    try {
-      var t = localStorage.getItem("theme");
-      return t === "light" || t === "dark" ? t : null;
-    } catch (e) {
-      return null;
-    }
-  }
 
   function apply(theme) {
     root.setAttribute("data-theme", theme);
@@ -34,11 +25,4 @@
       try { localStorage.setItem("theme", theme); } catch (e) { /* private mode */ }
     });
   }
-
-  // Follow the system setting until the visitor picks a theme themselves.
-  function onSystemChange(e) {
-    if (!saved()) apply(e.matches ? "dark" : "light");
-  }
-  if (system.addEventListener) system.addEventListener("change", onSystemChange);
-  else if (system.addListener) system.addListener(onSystemChange);
 })();

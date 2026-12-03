@@ -16,9 +16,7 @@
   <meta property="og:image" content="https://udbhateja.github.io/images/memoji.png">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:creator" content="@udbhateja">
-  <meta name="theme-color" content="#faf5ec" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)">
-  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf5ec">
 
   <link rel="icon" href="images/memoji.png" type="image/png">
   <link rel="apple-touch-icon" href="images/memoji.png">
@@ -27,14 +25,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,640;0,9..144,720;1,9..144,500;1,9..144,640&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
 
-  <!-- Theme: the visitor's saved choice, else their system setting. Runs before paint. -->
+  <!-- Theme: light by default; dark only if the visitor picked it. Runs before paint. -->
   <script>
     (function () {
-      var t = null;
-      try { t = localStorage.getItem("theme"); } catch (e) {}
-      if (t !== "light" && t !== "dark") {
-        t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      }
+      var t = "light";
+      try { if (localStorage.getItem("theme") === "dark") t = "dark"; } catch (e) {}
       document.documentElement.setAttribute("data-theme", t);
     })();
   </script>
