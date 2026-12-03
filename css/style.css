@@ -1433,3 +1433,37 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 @media (prefers-reduced-motion: reduce) {
   .nav, .nav-inner, .nav-inner::before, .nav-inner::after { transition: none; }
 }
+
+/* ==========================================================================
+   macOS 27 windows (try-out)
+   Even, rounder corners and soft, deep shadows in place of the flat
+   printed offset. The ink border stays so cards still feel like paper.
+   ========================================================================== */
+.window {
+  --win-r: 18px;
+  border-radius: var(--win-r);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 2px 4px rgba(33, 29, 23, 0.06),
+    0 10px 20px -10px rgba(33, 29, 23, 0.18),
+    0 28px 56px -24px rgba(33, 29, 23, 0.34);
+  transition: transform 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out);
+}
+.window:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 3px 6px rgba(33, 29, 23, 0.07),
+    0 16px 28px -12px rgba(33, 29, 23, 0.22),
+    0 40px 72px -28px rgba(33, 29, 23, 0.42);
+}
+.window-bar {
+  border-radius: calc(var(--win-r) - 2px) calc(var(--win-r) - 2px) 0 0;
+  background: linear-gradient(180deg, #f8f2e6, var(--paper-2));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  padding: 12px 16px;
+}
+.tl {
+  border: 0.5px solid rgba(33, 29, 23, 0.35);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45), inset 0 -1px 1px rgba(33, 29, 23, 0.12);
+}
