@@ -17,6 +17,8 @@
   --orange: #f05138;
   --orange-deep: #d43d26;
   --marker: #ffd66e;
+  --white: #fff;
+  --on-marker: #211d17;
   --shadow: 5px 6px 0 rgba(33, 29, 23, 0.16);
   --shadow-sm: 3px 4px 0 rgba(33, 29, 23, 0.14);
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -199,7 +201,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 }
 .key-btn:hover {
   text-decoration: none !important;
-  background: #fff;
+  background: var(--white);
   transform: translateY(1px);
   box-shadow: 0 2px 0 var(--ink);
 }
@@ -309,7 +311,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   box-shadow: var(--shadow-sm);
 }
 .btn-line:hover {
-  background: #fff;
+  background: var(--white);
   text-decoration: none;
   transform: translate(-1px, -1px);
   box-shadow: 4px 5px 0 rgba(33, 29, 23, 0.16);
@@ -345,7 +347,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   padding: 20px 10px 46px;
 }
 .hero-sticker {
-  background: #fff;
+  background: var(--white);
   border: 2px solid var(--ink);
   border-radius: 24px;
   box-shadow: var(--shadow);
@@ -701,7 +703,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   border-radius: 13px;
   border: 2px solid var(--ink);
   flex: none;
-  background: #fff;
+  background: var(--white);
 }
 .app-icon-pip { display: inline-flex; border: none; }
 .app-icon-pip svg { border-radius: 13px; border: 2px solid var(--ink); }
@@ -814,7 +816,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   color: inherit;
   transition: background 0.15s ease;
 }
-.ship-list a:hover { background: #fff; text-decoration: none; }
+.ship-list a:hover { background: var(--white); text-decoration: none; }
 .ship-list a:hover .ship-text strong { color: var(--orange-deep); }
 .ship-icon {
   width: 40px; height: 40px;
@@ -824,7 +826,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #fff;
+  background: var(--white);
   color: var(--ink);
 }
 .ship-icon-pt { background: #eef4ff; }
@@ -922,7 +924,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   margin: 0;
   position: sticky;
   top: calc(var(--nav-h) + 28px);
-  background: #fff;
+  background: var(--white);
   border: 2px solid var(--ink);
   padding: 12px 12px 14px;
   box-shadow: var(--shadow);
@@ -984,7 +986,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 .keys li:hover {
   transform: translateY(1.5px);
   box-shadow: 0 1px 0 var(--ink);
-  background: #fff;
+  background: var(--white);
 }
 .keys li:active {
   transform: translateY(2.5px);
@@ -1120,7 +1122,7 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
   border: 2px dashed var(--ink-3);
   padding: 8px 10px 6px;
   transform: rotate(3deg);
-  background: #fff;
+  background: var(--white);
   margin-bottom: 4px;
 }
 .postcard-right label {
@@ -1501,4 +1503,146 @@ a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-under
 @media (prefers-reduced-motion: reduce) {
   .icon-glass { transition: none; }
   .window:hover .icon-glass { transform: none; }
+}
+
+/* ==========================================================================
+   Dark mode - follows the visitor's system setting
+   Warm night paper, light chalk-ink lines, the same Swift orange.
+   ========================================================================== */
+html[data-theme="dark"] {
+  & {
+    --paper: #16130f;
+    --paper-2: #211d17;
+    --card: #1d1914;
+    --white: #26211a;
+    --ink: #f2eadc;
+    --ink-2: #cdc2ae;
+    --ink-3: #998f7b;
+    --line: #3a3329;
+    --line-strong: #f2eadc;
+    --orange: #ff6547;
+    --orange-deep: #ff8a6b;
+    --marker: #f2c75c;
+    --shadow: 5px 6px 0 rgba(0, 0, 0, 0.45);
+    --shadow-sm: 3px 4px 0 rgba(0, 0, 0, 0.4);
+    color-scheme: dark;
+  }
+
+  body { background-image: radial-gradient(rgba(242, 234, 220, 0.06) 1px, transparent 1.1px); }
+
+  /* text sitting on the yellow marker stays dark */
+  ::selection { color: var(--on-marker); }
+  .u-marker,
+  .window-award,
+  .loop-steps li:last-child,
+  .spotlight-banner { color: var(--on-marker); }
+  .spotlight-banner .spotlight-kicker { color: rgba(33, 29, 23, 0.72); }
+  .spotlight-banner, .window-award, .loop-steps li:last-child { border-color: var(--on-marker); }
+  .spotlight-banner .btn-line { background: #fffdf8; color: var(--on-marker); border-color: var(--on-marker); }
+  .spotlight-banner .btn-solid { border-color: var(--on-marker); }
+
+  /* phones keep a black frame */
+  .phone { background: #0b0a08; border-color: #3d372d; }
+
+  /* glass menu bar: smoked glass */
+  .nav-inner::before {
+    background: linear-gradient(-75deg,
+      rgba(29, 25, 20, 0.5), rgba(50, 44, 36, 0.72), rgba(29, 25, 20, 0.5));
+    box-shadow:
+      inset 0 1px 1px rgba(255, 255, 255, 0.16),
+      inset 0 -2px 3px rgba(255, 255, 255, 0.05),
+      inset 0 0 2px 5px rgba(255, 255, 255, 0.03),
+      0 14px 34px -12px rgba(0, 0, 0, 0.7),
+      0 2px 6px rgba(0, 0, 0, 0.35);
+  }
+  .nav-inner::after {
+    background:
+      conic-gradient(from var(--glass-rim) at 50% 50%,
+        rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0) 5% 40%,
+        rgba(255, 255, 255, 0.28) 50%, rgba(255, 255, 255, 0) 60% 95%,
+        rgba(255, 255, 255, 0.28)),
+      linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.08));
+  }
+  @media (max-width: 760px) {
+    .nav-links {
+      background: rgba(33, 29, 23, 0.82);
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.14),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.06),
+        0 18px 40px -14px rgba(0, 0, 0, 0.7);
+    }
+  }
+
+  /* macOS 27 windows: deeper, blacker shadows */
+  .window {
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.06) inset,
+      0 2px 4px rgba(0, 0, 0, 0.3),
+      0 10px 20px -10px rgba(0, 0, 0, 0.5),
+      0 28px 56px -24px rgba(0, 0, 0, 0.75);
+  }
+  .window:hover {
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, 0.06) inset,
+      0 3px 6px rgba(0, 0, 0, 0.35),
+      0 16px 28px -12px rgba(0, 0, 0, 0.55),
+      0 40px 72px -28px rgba(0, 0, 0, 0.85);
+  }
+  .window-bar {
+    background: linear-gradient(180deg, #2a251e, var(--paper-2));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  }
+  .tl { border-color: rgba(0, 0, 0, 0.45); }
+  .icon-glass { box-shadow: 0 6px 12px -6px rgba(0, 0, 0, 0.7), 0 14px 24px -14px rgba(0, 0, 0, 0.6); }
+  .icon-glass::after { background: linear-gradient(160deg, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.08) 32%, rgba(255, 255, 255, 0) 52%); }
+
+  .ship-icon-pt { background: #1f2a3d; }
+  .ship-icon-ai { background: #1c2e22; }
+  .form-status.ok { color: #5fd38d; }
+  .form-status.err { color: #ff7a66; }
+}
+
+/* ---------- Theme toggle ---------- */
+.nav-logo { margin-right: auto; }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  margin-left: 6px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 2px 2px 0 rgba(33, 29, 23, 0.16);
+  transition: transform 0.25s var(--ease-spring), background 0.2s ease;
+}
+.theme-toggle:hover { transform: rotate(-14deg) scale(1.06); }
+.theme-toggle:active { transform: scale(0.94); }
+.theme-toggle:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 3px; }
+.theme-toggle .icon-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+html[data-theme="dark"] .theme-toggle { box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.45); }
+.resume-actions { display: flex; align-items: center; gap: 12px; }
+@media (max-width: 760px) {
+  .theme-toggle { width: 36px; height: 36px; margin-left: 0; margin-right: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle { transition: none; }
+}
+
+/* Print always uses the light colors, even when the page is in dark mode */
+@media print {
+  html[data-theme="dark"] {
+    --paper: #faf5ec; --paper-2: #f3ecdf; --card: #fffdf8; --white: #fff;
+    --ink: #211d17; --ink-2: #57503f; --ink-3: #8d8471; --line: #e2d8c4;
+    --line-strong: #211d17; --orange: #f05138; --orange-deep: #d43d26; --marker: #ffd66e;
+    color-scheme: light;
+  }
+  .theme-toggle { display: none !important; }
 }

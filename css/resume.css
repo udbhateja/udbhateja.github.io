@@ -167,6 +167,10 @@
   .resume-actions .btn { padding: 9px 16px; }
 }
 
+@media screen {
+  html[data-theme="dark"] .resume-toolbar { background: rgba(22, 19, 15, 0.86); }
+}
+
 /* ---------- Print: clean 2-page A4 ---------- */
 @media print {
   @page {
