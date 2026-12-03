@@ -58,49 +58,11 @@
     <!-- ============ PROFILE ============ -->
     <section class="r-section">
       <h2>Profile</h2>
-      <p>Senior iOS Specialist (9+ yrs) shipping applied AI and agent products end-to-end. Founder of
-        <strong>Lumer</strong> - on-device + cloud LLM coach on iOS and macOS, WWDC25 Bangalore hackathon winner.
-        Solo-built an autonomous Claude-driven intelligence pipeline at F-Secure that scrapes, reasons, and opens
-        PRs without prompting. Daily driver of Claude Code, Cursor, and Codex to ship faster without losing
-        quality. Heading to WWDC26 Hackathon with a new project.</p>
-    </section>
-
-    <!-- ============ FEATURED PROJECTS ============ -->
-    <section class="r-section">
-      <h2>Featured Projects</h2>
-
-      <article class="r-entry">
-        <h3>Lumer - AI Fitness &amp; Wellness Coach (iOS + macOS) <span class="r-role">· Founder</span></h3>
-        <p class="r-meta"><a href="https://lumer.app">lumer.app</a> · in beta on TestFlight</p>
-        <ul>
-          <li>Founded and built solo on iOS and macOS.</li>
-          <li>On-device LLM via Apple FoundationModels (iOS 26+); cloud fallback via Cohere; multi-provider AI
-            architecture. SwiftUI + SwiftData with VersionedSchema migrations, App Intents, Widget Extension,
-            HealthKit, TelemetryDeck analytics.</li>
-          <li>WWDC25 Hackathon Bangalore winner, Pan-India finalist.</li>
-        </ul>
-      </article>
-
-      <article class="r-entry">
-        <h3>F-Secure Product Portfolio Intelligence - Autonomous Claude Agent <span class="r-role">· AI Hack Day 2026, internal</span></h3>
-        <ul>
-          <li>Solo-built (~20 hrs) an autonomous, weekly-scheduled intelligence pipeline.</li>
-          <li>Scrapes 5 external sources (competitors, F-Secure public pages, analyst news, security news, arXiv);
-            runs Sonnet 4.6 extraction + Opus 4.7 gap analysis on AWS Bedrock with prompt-cached inventory;
-            opens dated PRs with drafted competitive-intelligence signals and updates a live dashboard.</li>
-          <li>Python 3.13, GitHub Actions, AWS SSO / OIDC-federated IAM. Promptless, in production.</li>
-        </ul>
-      </article>
-
-      <article class="r-entry">
-        <h3>Photos Takeout for iCloud - App Initio Ltd <span class="r-role">· Contract macOS Engineer, 2023</span></h3>
-        <p class="r-meta"><a href="https://photostakeout.com">photostakeout.com</a></p>
-        <ul>
-          <li>Native AppKit macOS app for exporting iCloud and Mac Photos libraries into folders organized by
-            year, album, or date - with metadata and full-resolution preservation.</li>
-          <li>Supports macOS High Sierra through Tahoe.</li>
-        </ul>
-      </article>
+      <p>Senior iOS engineer with 9+ years building native apps in Swift, SwiftUI and UIKit for millions of users,
+        and building the AI-native engineering workflows teams now ask for. At F-Secure I've owned four modules of a
+        US carrier's security app and am the sole iOS engineer on a networking SDK shipped to multiple apps; at
+        Biofourmis I led a 4-person mobile team. Founder of <strong>Lumer</strong>, an on-device workout and meal
+        planner, live on the App Store and featured in Swift Spotlight.</p>
     </section>
 
     <!-- ============ WORK EXPERIENCE ============ -->
@@ -109,62 +71,67 @@
 
       <article class="r-entry">
         <h3>Senior iOS Specialist <span class="r-role">· F-Secure</span></h3>
-        <p class="r-meta">Sep 2024 - Current</p>
+        <p class="r-meta">Sep 2024 - Present · Promoted from iOS Specialist in May 2026 · Top rating ("Outstanding Peaks") in the 2025 review</p>
         <ul>
-          <li>Own core modules in Analytics and SecureDNS - shipped across consumer security apps used by millions.</li>
-          <li>Solo-built (AI Hack Day 2026) an autonomous Claude pipeline on AWS Bedrock - scrapes 5 sources,
-            opens weekly auto-PRs, promptless and in production.</li>
-          <li>Designed Core Data performance fixes resolving long-standing crashes; raised unit test coverage and
-            championed unit testing culture.</li>
-          <li>Daily Claude Code + Cursor user; modular Swift Package architecture across the consumer security suite.</li>
+          <li><strong>AT&amp;T ActiveArmor</strong> (<a href="https://apps.apple.com/us/app/at-t-activearmor/id1218465964">App Store</a>), a consumer security app used by millions in the US: owned the Financial Protection, Identity Insurance, Analytics and SecureDNS modules. Go-to reviewer for about 15 colleagues, with ~300 PR reviews in 10 months.</li>
+          <li><strong>SDK development:</strong> sole iOS engineer on SecureDNS (networking, Network Extension, public API), shipped as an XCFramework to multiple apps. Fixed a data-residency bug across 4 SDK repos with semver releases.</li>
+          <li><strong>Billing, identity and security:</strong> built postpaid carrier billing end to end and subscription self-healing, plus identity verification, multi-step enrollment and the Master Password vault unlock (biometrics, rate limiting, lockout).</li>
+          <li><strong>Stability:</strong> fixed a long-standing Core Data crash on locked devices, a cold-start SDK initialisation race and a launch crash after an SPM migration, and shipped a hotfix when a "VPN active" check blocked new iOS 27 users.</li>
+          <li><strong>Testing and releases:</strong> brought TDD to the team (~205 XCTest unit tests on CI), ran staged App Store rollouts (1% → 100%) to millions of users, and led the iOS 27 / Xcode 27 impact study for the US carrier partner.</li>
+          <li><strong>AI bug-fix loop:</strong> co-own a Claude agent loop that takes a bug to root cause, failing tests first, a fix, a 6-agent review and a device check, and a person always merges. Wrote its charter and baselines and built the orchestrator, in the company's AI-native pilot.</li>
+          <li><strong>AI tooling:</strong> built the team's multi-agent PR reviewer (used on ~65-70 PRs by 7 engineers). Top committer to the team's Claude Code plugin (24 releases in 13 weeks). Coach iOS and Android colleagues on AI-assisted coding.</li>
         </ul>
       </article>
 
       <article class="r-entry">
         <h3>Technical Lead <span class="r-role">· Biofourmis</span></h3>
-        <p class="r-meta">Dec 2020 - Aug 2024</p>
+        <p class="r-meta">Dec 2020 - Aug 2024 · Led a 4-person mobile team · Healthcare apps in clinical use</p>
         <ul>
-          <li>Led end-to-end development of patient monitoring apps for heart failure, hypertension, and diabetes.</li>
-          <li>Modernized the mobile stack by introducing SwiftUI + Combine.</li>
-          <li>Drove architectural decisions, mentored juniors/interns, and participated in technical hiring.</li>
-          <li>Designed secure modules using SSL Pinning, encrypted storage, and resilient networking.</li>
+          <li><strong>Biofourmis Care@Home</strong> (<a href="https://apps.apple.com/in/app/biofourmis-care-home/id1544687811">App Store</a>): condition modules and vital-signs displays, BLE medical-device integration with reliable reconnection, and offline-first sync for patients' homes.</li>
+          <li><strong>Ametris Connect</strong> (<a href="https://apps.apple.com/us/app/ametris-connect/id6742225343">App Store</a>): clinical-trial patient app that collects study data from connected devices.</li>
+          <li>Moved the stack to SwiftUI and Combine with a modular Swift Package architecture; SSL pinning, encrypted storage and resilient networking for patient data.</li>
+          <li>Drove architecture decisions, mentored engineers and interns, and ran mobile hiring.</li>
         </ul>
       </article>
 
       <article class="r-entry">
         <h3>Earlier <span class="r-role">· 2017 - 2020</span></h3>
         <ul>
-          <li>Senior Associate at Zapbuild Technologies (RxSwift, GraphQL, streaming SDKs).</li>
-          <li>Junior iOS Developer at Apptunix.</li>
+          <li>Senior Associate Technology, Zapbuild Technologies (Jun 2018 - Oct 2020): Swift client apps with RxSwift, GraphQL, WebSockets, push and video streaming.</li>
+          <li>Junior iOS Developer, Apptunix (Jan 2017 - Jun 2018): Objective-C, then Swift, client apps shipped to the App Store.</li>
         </ul>
       </article>
     </section>
 
-    <!-- ============ OTHER SHIPPED PROJECTS ============ -->
+    <!-- ============ PROJECTS ============ -->
     <section class="r-section">
-      <h2>Other Shipped Projects</h2>
+      <h2>Projects</h2>
 
       <article class="r-entry">
-        <h3>AT&amp;T ActiveArmor <span class="r-role">· F-Secure (iOS)</span></h3>
-        <p class="r-meta"><a href="https://apps.apple.com/us/app/at-t-activearmor/id1218465964">App Store</a></p>
-        <p>Major features for a high-scale security app used by millions in the US. Secure data vault, DNS
-          security integrations, analytics pipelines. Contributed to an IAM-focused SDK reused across multiple
-          AT&amp;T apps.</p>
+        <h3>Lumer - Workout &amp; Meal Planner <span class="r-role">· Founder, built solo</span></h3>
+        <p class="r-meta"><a href="https://apps.apple.com/us/app/lumer-wellness-ai-fitness/id6749476041">App Store</a> · <a href="https://lumer.app">lumer.app</a> · <a href="https://www.linkedin.com/pulse/swift-spotlight-uday-bhateja-launching-lumer-on-device-bj0vc">Featured in Swift Spotlight</a></p>
+        <p>SwiftUI, SwiftData, HealthKit, App Intents, Widgets, in-app subscriptions (RevenueCat), Swift Testing, and on-device
+          Apple Foundation Models with a cloud fallback. Its hackathon build (evolvUI) won Indehub Bangalore and was a
+          pan-India finalist.</p>
       </article>
 
       <article class="r-entry">
-        <h3>Biofourmis Care <span class="r-role">· Biofourmis (iOS + BLE devices)</span></h3>
-        <p class="r-meta"><a href="https://apps.apple.com/in/app/biofourmis-care-home/id1544687811">App Store</a></p>
-        <p>Built modules for heart failure, hypertension, and diabetic patient apps. Vital signs display,
-          BLE device integration, SSL Pinning.</p>
+        <h3>Photos Takeout for iCloud <span class="r-role">· Contract macOS engineer, 2023</span></h3>
+        <p class="r-meta"><a href="https://photostakeout.com">photostakeout.com</a></p>
+        <p>Native AppKit app that exports iCloud and Mac Photos libraries into folders by year, album or date, keeping
+          metadata and full resolution. Supports macOS High Sierra through Tahoe.</p>
       </article>
 
       <article class="r-entry">
-        <h3>Free Market Music <span class="r-role">· Freelance, Tech Lead (iOS)</span></h3>
-        <p class="r-meta"><a href="https://apps.apple.com/us/app/free-market-music/id1440070521">App Store</a> · <a href="https://freemarketmusic.com">freemarketmusic.com</a></p>
-        <p>Direct-to-fan music sales platform - fans buy albums with full royalties to artists; certified sales
-          count toward Luminate/RIAA charts. Led iOS development with one junior dev; built album purchase flow,
-          offline audio playback, and artist campaign UI.</p>
+        <h3>Free Market Music <span class="r-role">· Led iOS with one junior developer</span></h3>
+        <p class="r-meta"><a href="https://apps.apple.com/us/app/free-market-music/id1440070521">App Store</a></p>
+        <p>Music store app: album purchase flow, offline audio playback and artist campaign UI.</p>
+      </article>
+
+      <article class="r-entry">
+        <h3>Gadouri Sahib <span class="r-role">· iOS and Android</span></h3>
+        <p class="r-meta"><a href="https://gadourisahib.org">gadourisahib.org</a></p>
+        <p>React Native (Expo, TypeScript) community app in three languages, plus its website.</p>
       </article>
     </section>
 
@@ -173,42 +140,59 @@
       <h2>Skills</h2>
       <dl class="r-skills">
         <div>
-          <dt>Languages &amp; Apple Platforms</dt>
-          <dd>Swift, SwiftUI, Objective-C, UIKit, AppKit, SwiftData, Combine, App Intents, HealthKit, Widgets,
-            Core Animation, Core Graphics</dd>
+          <dt>iOS &amp; macOS</dt>
+          <dd>Swift, SwiftUI, UIKit, AppKit, Combine, Swift Concurrency, Swift Package Manager, Objective-C, Core Data,
+            SwiftData, App Intents, WidgetKit, HealthKit, Instruments, MetricKit, accessibility (VoiceOver, Dynamic Type)</dd>
         </div>
         <div>
-          <dt>Applied AI &amp; Agents</dt>
-          <dd>Apple Intelligence (FoundationModels - on-device LLM) · LLM integration: Cohere, OpenRouter,
-            Claude (Anthropic) via AWS Bedrock · multi-provider AI architecture, prompt caching, streaming AI
-            interaction UI · coding agents: Claude Code, Cursor, Codex</dd>
+          <dt>Applied AI</dt>
+          <dd>Apple Foundation Models (on-device), Claude via AWS Bedrock, Cohere, multi-provider architecture, prompt
+            caching · Claude Code, Cursor, GitHub Copilot · agent loops, skills, multi-agent review, MCP</dd>
         </div>
         <div>
-          <dt>Architecture &amp; System Design</dt>
-          <dd>MVVM, Coordinator, Modular, Service Layer, Factory · REST, GraphQL, sockets, streaming APIs,
-            real-time systems</dd>
+          <dt>Architecture</dt>
+          <dd>Modular Swift packages, MVVM, VIPER, Clean Architecture, Coordinator, dependency injection, XCFramework SDKs ·
+            REST, GraphQL, WebSockets</dd>
         </div>
         <div>
-          <dt>Mobile Security</dt>
-          <dd>SSL Pinning, CryptoSwift, secure storage, secure data vault, DNS security</dd>
+          <dt>Security &amp; identity</dt>
+          <dd>Keychain, biometrics (LocalAuthentication), identity verification and enrollment, encryption, SSL pinning,
+            DNS security, privacy-aware logging, Checkmarx, Snyk</dd>
         </div>
         <div>
-          <dt>Performance &amp; Tooling</dt>
-          <dd>Instruments, memory profiling, debugging, GCD, OperationQueue, push notifications</dd>
+          <dt>Payments &amp; integrations</dt>
+          <dd>StoreKit, subscriptions, carrier billing, push notifications, deep links, analytics (mParticle, Firebase,
+            TelemetryDeck), Crashlytics, feature flags</dd>
         </div>
         <div>
-          <dt>Workflow</dt>
-          <dd>Agentic workflows, Git, GitHub Actions, AWS SSO + OIDC, Agile (Scrum)</dd>
+          <dt>Testing &amp; delivery</dt>
+          <dd>XCTest, Swift Testing, TDD, CI/CD (Jenkins, GitHub Actions), TestFlight, App Store Connect, staged rollouts</dd>
         </div>
       </dl>
     </section>
 
-    <!-- ============ EDUCATION ============ -->
+    <!-- ============ EDUCATION & CERTIFICATIONS ============ -->
     <section class="r-section">
-      <h2>Education</h2>
+      <h2>Education &amp; Certifications</h2>
       <article class="r-entry">
         <h3>Bachelor of Technology in Computers <span class="r-role">· IGCE, Punjab Technical University</span></h3>
         <p class="r-meta">2013 - 2017 · 86.06%</p>
+      </article>
+      <article class="r-entry">
+        <h3>Claude Code in Action <span class="r-role">· Anthropic Academy certificate</span></h3>
+        <p class="r-meta">Oct 2026 · <a href="https://academy.claude.com/verify/d194146df4c48a0fb40e47a63775c181">verify</a></p>
+      </article>
+      <article class="r-entry">
+        <h3>Generative AI for Software Engineering <span class="r-role">· Skiller Whale</span></h3>
+        <p class="r-meta">2025</p>
+      </article>
+      <article class="r-entry">
+        <h3>NPTEL: Object-Oriented Analysis and Design <span class="r-role">· IIT Kharagpur</span></h3>
+        <p class="r-meta">2019 · 92% · Elite + Gold, top 5%</p>
+      </article>
+      <article class="r-entry">
+        <h3>NPTEL: Programming, Data Structures and Algorithms <span class="r-role">· IIT Madras</span></h3>
+        <p class="r-meta">2016 · 97% · Elite</p>
       </article>
     </section>
 
